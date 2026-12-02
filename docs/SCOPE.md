@@ -12,4 +12,4 @@ no bullet here — the brief already carries `docs/DECISIONS.md`.
 
 ## Out of scope
 
-- <**Thing not to recommend** — one line on why not; pointer if any.>
+- **Real student, parent or payment data in this repo** — it's public; real data goes in the private `tutoring-crm-data` (CLAUDE.md, Project).

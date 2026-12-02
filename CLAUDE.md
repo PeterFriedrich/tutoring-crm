@@ -6,7 +6,9 @@
      derive from the code (layout, dependency lists) does not. -->
 
 ## Project
-<One or two sentences: what this is, what it produces, what it deliberately is not.>
+Software for running a small tutoring practice: students and parents, inquiries, scheduled sessions, rates, invoices and payments. A clean start; the old public `tutor-data` repo is not reused.
+
+**This repo is code only and PUBLIC; all real data lives in the private repo `PeterFriedrich/tutoring-crm-data`, cloned at the gitignored `data/raw/private/`.** No student or parent name, contact, note, schedule, rate or payment goes in a tracked file here — not in code, tests, docs, TODO items, commit messages or PR text. Tests use made-up fixtures.
 
 ## Key Files
 - `TODO.md` — living backlog and **the source of truth for progress**. Read it first to know what to work on; update it in place as items open/close. Session summaries narrate *what happened*; TODO.md owns *what's left*. Never redo a closed item without asking — its `## Done` section lists every closed item in one line each. Conversely, an *open* item can be stale — reproduce the symptom and re-measure the stated cause before acting on it. **When an item closes, move its body to `docs/TODO_archive.md` and leave a `## Done` line** (`python tools/todo_archive.py` does it in bulk) — this file is read every session, so it must hold live work, not history.
